@@ -11,7 +11,7 @@ import (
 )
 
 // API_TOKEN_FIELD is the field name in the secret data containing the api token.
-const API_TOKEN_FIELD = "apiToken"
+const API_TOKEN_FIELD = "CLOUDFLARE_API_TOKEN"
 
 // DNSRecordOptions contains optional parameters for creating or updating a DNS record.
 type DNSRecordOptions struct {

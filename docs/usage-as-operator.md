@@ -24,7 +24,7 @@ metadata:
   namespace: garden-dev
 type: Opaque
 data:
-  apiToken: base64(api token)
+  CLOUDFLARE_API_TOKEN: base64(api token)
 ```
 
 

@@ -6,7 +6,7 @@ metadata:
   namespace: shoot--foobar--gcp
 type: Opaque
 data:
-# apiToken: base64(apiToken)
+# CLOUDFLARE_API_TOKEN: base64(apiToken)
 ---
 apiVersion: extensions.gardener.cloud/v1alpha1
 kind: Cluster
